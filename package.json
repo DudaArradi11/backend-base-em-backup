@@ -1,0 +1,37 @@
+{
+  "name": "backend-base-em",
+  "version": "1.0.0",
+  "description": "API RESTful em N-Camadas para leituras ambientais",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "import:csv": "node src/scripts/importCsv.js",
+    "import:csv:clear": "node src/scripts/importCsv.js --clear",
+    "reset:leituras": "node src/scripts/resetLeituras.js",
+    "test:api": "node src/scripts/testApiAxios.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "sequelize",
+    "postgresql",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.10.0",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
